@@ -1,0 +1,12 @@
+body { background:#f3f5f9; color:#263238; font-family:Arial,sans-serif; }
+.topbar { background:#292b3a; min-height:60px; }
+.sidebar { width:230px; min-height:calc(100vh - 60px); background:#202231; flex-shrink:0; }
+.sidebar a { display:block; color:#d9dbea; text-decoration:none; padding:11px 12px; border-radius:7px; margin:4px 0; }
+.sidebar a:hover { background:#34374b; color:#fff; }
+.content { min-width:0; }
+.stat-card { border:0; border-left:4px solid #6c63ff; box-shadow:0 3px 12px #20223112; }
+.cover-thumb { width:55px; height:75px; object-fit:cover; border-radius:5px; background:#eee; }
+.cover-preview { width:125px; height:170px; object-fit:cover; border-radius:8px; background:#eee; }
+.login-page { min-height:100vh; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#242638,#6257a8); }
+.login-card { width:100%; max-width:420px; border:0; border-radius:15px; }
+@media(max-width:760px){ .sidebar{width:170px;padding:10px!important}.content{padding:16px!important}.sidebar a{font-size:14px} }
